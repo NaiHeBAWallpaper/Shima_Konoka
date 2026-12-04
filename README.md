@@ -1,3 +1,5 @@
+![Shima Konoka wallpaper preview](assets/loading.jpg)
+
 # Shima Konoka
 
 A Blue Archive web wallpaper for Wallpaper Engine.
